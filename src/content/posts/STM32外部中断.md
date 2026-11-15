@@ -52,4 +52,15 @@ void Counter_Init(void)
 	
 	
 }
+
+//编写中断函数
+void EXTI15_10_IRQHandler(void)
+{
+	if (EXTI_GetITStatus(EXTI_Line14) ==  SET){
+		
+	EXTI_ClearITPendingBit(EXTI_Line14);
+	
+	}
+}
+
 ```
