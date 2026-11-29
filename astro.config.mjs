@@ -101,7 +101,7 @@ export default defineConfig({
 			]
 		: [],
 
-	site: "https://www.kierblog.xyz",
+	site: "https://kierblog.pages.dev",
 	//base: "/",
 	trailingSlash: "always",
 	compressHTML: true,
