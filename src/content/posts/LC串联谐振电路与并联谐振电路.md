@@ -9,5 +9,10 @@ pinned: false
 lang: zh-CN
 ---
 
+### 谐振频率
+
+$$
+\boxed{f_0 = \frac{1}{2\pi\sqrt{LC}}}
+$$
 
 ![LC串联谐振电路与并联谐振电路](/images/LC串联谐振电路与并联谐振电路/lc.jpg)
